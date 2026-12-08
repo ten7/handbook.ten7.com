@@ -126,6 +126,9 @@ Jekyll::Hooks.register :site, :pre_render do |site|
     item.data['markdown_source'] = item.content.dup
   end
 
+  home = AiReadiness.content_items(site).find { |i| i.url == '/' }
+  site.config['home_date_modified'] = home && home.data['date_modified']
+
   images = {}
   videos = {}
   AiReadiness.content_items(site).each do |item|
