@@ -49,4 +49,4 @@ TEN7 first went through the DiSC assessment for the entire team in 2016, and itâ
 
 ## Who We Like to Work With
 
-We like to work with nice people who have interesting problems for us to solveâ€”especially complex integrations. We also like to work with companies who work for social good. At the end of the day, we want our work to have a net positive impact. We want to leave the world a better place.
+We work with mission-driven organizations on websites that carry real public trust. We support them with guaranteed fast response times, human-engineered code, and modern, accessible design. At the end of the day, we want our work to have a net positive impact. We want to leave the world a better place.
