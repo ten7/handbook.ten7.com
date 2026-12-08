@@ -25,16 +25,28 @@ for ua in OAI-SearchBot ChatGPT-User GPTBot ClaudeBot; do
 done
 ```
 
-## 2. X-Robots-Tag on non-HTML files (AIR-4.4)
+## 2. X-Robots-Tag on non-HTML files (AIR-4.4, RED-5)
 
-Rules > Transform Rules > Modify Response Header > Set static.
+Two Response Header Transform Rules existed on the ten7.com zone, with no
+hostname condition, so they hit every site in the zone:
 
-| Match | Header | Value |
+| Rule | Match | Header |
 | --- | --- | --- |
-| `http.request.uri.path.extension in {"png" "ico" "svg" "webmanifest"}` (icons) | `X-Robots-Tag` | `noindex` |
-| `http.request.uri.path.extension eq "pdf"` (benefit plan documents) | `X-Robots-Tag` | `noindex, nofollow` if they should stay out of search, otherwise `all`. Decide deliberately. |
+| xRobots on non html | extension in png, ico, svg, webmanifest | `X-Robots-Tag: noindex` |
+| xrobots non html 2 | extension equals pdf | `X-Robots-Tag: noindex, nofollow` |
+
+The Readiness Index flags `noindex` on PDFs and images (RED-5). Both rules were
+**disabled, not deleted, on 2026-12-08**, which moved the handbook from 94 to
+95. To restore them: Cloudflare > ten7.com > Rules > Transform Rules > Modify
+Response Header, then re-enable them. Transform rules apply at response time,
+so no cache purge is needed either way.
+
+Who created the rules, and why, was not recorded. Cloudflare's account Audit
+Log shows it. Before deleting them for good, check that nobody wanted the
+benefit-plan PDFs kept out of search results.
 
 Verify: `curl -sI https://handbook.ten7.com/favicon-32x32.png | grep -i x-robots`
+(prints nothing when the header is gone).
 
 ## 3. Markdown negotiation and caching (AIR-7.3, 7.4)
 
