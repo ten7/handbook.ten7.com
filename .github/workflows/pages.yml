@@ -27,6 +27,9 @@ jobs:
           fetch-depth: 0
       - uses: ruby/setup-ruby@v1
         with:
+          # The 3.3 series, not an exact patch: newer runner images only carry
+          # the latest patch of each series. .ruby-version stays the local pin.
+          ruby-version: '3.3'
           bundler-cache: true
       - uses: actions/configure-pages@v5
       - run: bundle exec jekyll build

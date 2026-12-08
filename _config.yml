@@ -41,7 +41,7 @@ nav:
           description: "Insurance, 401k and more"
           url: "/ourbenefits.html"
         - title: "How We Do Things"
-          description: "Working remotely, Slack, Harvest"
+          description: "Working remotely, Slack, Tempo"
           url: "/howwedothings.html"
         - title: "Travel"
           description: "Our travel and expense policy"
