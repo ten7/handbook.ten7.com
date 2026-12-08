@@ -8,4 +8,11 @@ permalink: /sitemap.xml
     <loc>{{ '/sitemap-pages.xml' | absolute_url }}</loc>{% assign newest = site.pages | map: 'date_modified' | sort | last %}{% if newest %}
     <lastmod>{{ newest }}</lastmod>{% endif %}
   </sitemap>
+{%- if site.media_image_pages > 0 %}
+  <sitemap>
+    <loc>{{ '/sitemap-images.xml' | absolute_url }}</loc>
+  </sitemap>{% endif %}{% if site.media_video_pages > 0 %}
+  <sitemap>
+    <loc>{{ '/sitemap-video.xml' | absolute_url }}</loc>
+  </sitemap>{% endif %}
 </sitemapindex>
