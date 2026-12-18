@@ -20,7 +20,7 @@ Our canonical time zome is CST, which means that we expect that business is done
 
 ### Flexible Hours
 
-We trust each other to put in at least 32 hours per week — whether those hours are before the sun rises or after the kids have gone to bed. It’s not uncommon that a personal appointment runs long during the day, so you log a few evening hours. This is ok! We understand life happens. Do what you need to do, make sure you're meeting the 32 hour minimum as a full-time employee, and keep everyone apprised of your status on Slack. Please note: We all have different amounts of planned _billable_ hours depending on our role; please talk with your direct manager if you're unclear on your number of planned hours.
+We trust every full-time team member to put in at least 32 hours per week — whether those hours are before the sun rises or after the kids have gone to bed. It’s not uncommon that a personal appointment runs long during the day, so you log a few evening hours. This is ok! We understand life happens. Do what you need to do, make sure you're meeting the 32 hour minimum as a full-time employee, and keep everyone apprised of your status on Slack. Please note: We all have different amounts of planned _billable_ hours depending on our role; please talk with your direct manager if you're unclear on your number of planned hours.
 
 ### Side Jobs
 
@@ -64,7 +64,7 @@ Another thing that Zoom conferencing is great for is screen sharing. We share sc
 
 ### IRL
 
-Being remote can be great (puppy time, yay!), but we also know it’s important to come together in person. If you live close to another TEN7 team member, we encourage you to grab a coffee or a meal together! Otherwise, we have in-person meet-ups a few times a year. Sometimes it will be a working session and other times it will be a meal, because we all understand the importance of good food (by the way, check out the **\#food** Slack channel).
+Being remote can be great (puppy time, yay!), but we also know it’s important to come together in person. If you live close to another TEN7 team member, we encourage you to grab a coffee or a meal together! Otherwise, we have in-person meet-ups a few times a year. Sometimes it will be a working session and other times it will be a meal, because we all understand the importance of good food.
 
 ## Time Tracking
 
@@ -104,7 +104,7 @@ Most internal hours should be tracked to your department's Admin task (e.g. Oper
 
 We don’t believe in meetings for meetings’ sake. We’ll only hold meetings if we have a goal, if we need to meet with a client, or if it’s more efficient to hash things out in a meeting vs. doing it over Slack.
 
-We have a weekly company meeting each Monday at 9:30 a.m. CST. Ivan or the Leadership team will share updates, the team can connect, and anyone can bring any topic to the table. We'll always record this meeting so you can watch it later if you're not able to join.
+We have a weekly company meeting each Monday at 10:00 a.m. CST. Each person on the team has a role in this meeting, and anyone can bring any topic to the table. We'll always record this meeting so you can watch it later if you're not able to join.
 
 You also may have a daily [standup](https://en.wikipedia.org/wiki/Stand-up_meeting), depending on which projects you're working on. 
 
