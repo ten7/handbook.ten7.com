@@ -55,34 +55,9 @@ Please note:
 - You will get next day business support and accidental damage coverage on this equipment, so if you spill something on your machine or drop it or the cat jumps on it and fries it, we will get a replacement or a repair at your location on the next business day.
 - When it's time for a device upgrade after three years, we will verify the fair market value of your current device. At that time, you may choose to purchase the item from TEN7 for that value if you'd like, OR you can return the device to TEN7. In either case, you will receive a replacement machine.
 
-### Technology Stipend
-
-As a distributed agency, we know how important it is to have reliable technology. We expect you to have current and working equipment so you’re able to effectively do your job.
-
-You will have a $900 stipend available to you on your day of hire to use toward any technology or work-related services that best suit your needs. The stipend is not considered cash — it is an annual budget available to you that expires and renews at the end of each 1-year period. You'll use your personal credit card for any item you want to purchase and submit the receipt for reimbursement via Compt within 60 days of the date on your receipt.  Please note:
-
-* Compt submissions get approved on the 1st of each month. If you have submitted your expenses by then, they'll show up by your last paycheck of that month.
-* You will retain ownership of any item purchased with this stipend. 
-* Because this stipend is a budget rather than cash, you are not owed any remaining balance if you leave the company for any reason.
-
-Examples of appropriate uses of the stipend:
-
-* Tablet, monitor or phone
-* External hard drive, keyboard, mouse, microphone, headset
-* Setting up your home office (buying furniture, etc.)
-* Internet service, cell phone service
-
-TEN7 will cover the cost for required software and tools, such as licenses for PHPStorm, JIRA, etc as well as a professional quality headset. Please talk with Dani if you need any of these things or anything else in order to do your work for TEN7. 
-
 ## 1Password for Families
 
 Through TEN7's 1Password Business account, you'll be able to sign up for a free 1Password for Families membership for you and up to 5 family members. We encourage you to take advantage of this in the name of better security for everyone! You can redeem your free account [here](https://support.1password.com/link-family/). 
-
-## Carbon Offset
-
-TEN7 cares about our environment. To that end, we purchase 2 Renewable Energy Certificates and 5 Water Restoration Certificates per person each quarter from [BEF] (https://store.b-e-f.org/business/). This helps contribute to carbon neutrality for us as a company.
-
-* Listen to our podcast [episode #53](https://ten7.com/podcast/episode/heather-schrock-bonneville-environmental-foundation) where Ivan interviews the BEF representative who manages our certificates to learn more.
 
 ## TEN7 Lunches
 
@@ -109,7 +84,7 @@ In general, your schedule can be flexible. We expect you to keep your priorities
 
 ## Paid Time Off (PTO)
 
-PTO is time requested at least 2 weeks in advance for rest, travel and stepping away from your computer. Upon hire, you’ll accrue paid time off at a rate of ~0.29 days per week worked, which is equivalent to 15 days annually. Each year on your date of hire anniversary, you'll accrue one additional day per year until you max out at 25 days.
+PTO is time requested at least 2 weeks in advance for rest, travel and stepping away from your computer. As a full-time employee, upon hire, you’ll accrue paid time off at a rate of ~0.29 days per week worked, which is equivalent to 15 days annually. Each year on your date of hire anniversary, you'll accrue one additional day per year until you max out at 25 days.
 
 * You may use PTO for vacation, personal days and sick days.
 * PTO requests should be in increments of 3.2 hours, or 1/2 day. If you need to take off less than 1/2 a day, there's no need to request that time as PTO. We trust that you'll make up the time later in the week. Although you accrue PTO hours throughout the year, it is not meant to be requested on an hourly basis, but rather on a daily or half-daily basis. 
@@ -117,20 +92,9 @@ PTO is time requested at least 2 weeks in advance for rest, travel and stepping 
 * If you need more paid time off than you’ve earned, it’s okay for you to take a few days in advance of earning them, as long as it’s approved beforehand.
 * Any PTO you have remaining at the end of the year will roll over to the following year and will continue to accrue only until you've reached your avaialable maximum. As an example, let's say you have 15 days of available PTO per year. If, at the end of X year, you have 5 days remaining, those 5 days will roll over to the following year and will continue to accrue until you've accrued 15 total days for that year (your maximum).
 
-In addition to your PTO days, you have two paid days off annually to use for professional development. You can find additional details about this in the Professional Development section of this handbook.
-
 ## Personal Wellness Time
 
 In addition to the PTO you accrue, you may also request Personal Wellness days throughout the year. We trust you to request these as you need them for anything health-related: doctors appointments, illness, mental health and rest.
-
-## Mental Wellness Stipend
-
-In addition to time off for Personal Wellness, you'll receive a $100 annual stipend to use toward a mental wellness app of your choice. Examples include: Headspace, Calm or BetterHelp Therapy. 
-
-The stipend is not considered cash — it is an annual budget available to you that expires and renews at the end of each 1-year period. You'll use your personal credit card for any item you want to purchase and submit the receipt for reimbursement via Compt within 60 days of the date on your receipt. Please note: 
-
-* Compt submissions get approved on the 1st of each month. If you have submitted your expenses by then, they'll show up by your last paycheck of that month.
-* Because this stipend is a budget rather than cash, you are not owed any remaining balance if you leave the company for any reason.
 
 ## Personal Leave of Absence
 
@@ -196,20 +160,6 @@ In the unfortunate event that you experience the loss of a family member or frie
 ## Jury Duty
 
 If you’re called to serve on a jury, you’ll receive your full pay for up to five days while you’re serving. However, if jury duty runs longer than five days, TEN7 won’t cover your pay starting on the sixth business day of jury duty. Please make sure to request the time off in Gusto and then log it in Tempo under INT-6 Time Off: Jury Duty.
-
-
-## Professional Development
-
-TEN7 encourages employees to keep learning and growing professionally. You'll receive a $250 annual stipend to use towards a conference or an educational experience of your choosing (including books). The stipend is not considered cash — it is an annual budget available to you that expires and renews at the end of each 1-year period. You'll use your personal credit card for any item you want to purchase and submit the receipt for reimbursement via Compt within 60 days of the date on your receipt. Please note: 
-
-* Compt submissions get approved on the 1st of each month. If you have submitted your expenses by then, they'll show up by your last paycheck of that month.
-* Because this stipend is a budget rather than cash, you are not owed any remaining balance if you leave the company for any reason.
-
-Examples of appropriate uses of the stipend:
-
-* Conference or workshop tickets
-* Travel and/or food related to any conferences you attend 
-* Books or other educational materials related to your job 
 
 ### Conferences
 If you are presenting at a conference or other event as a TEN7 representative, you can log up to 12 hours of time under issue INT-4 Growth: Admin in Tempo for the time you need to prepare for your presentation. 
